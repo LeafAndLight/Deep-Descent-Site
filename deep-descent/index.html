@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14090a">
+  <meta name="description" content="Deep Descent is a VR horror extraction roguelite for Meta Quest. Mine the depths, collect souls, and make it back to Vexa's elevator alive.">
+  <meta property="og:title" content="Deep Descent | Leaf &amp; Light Studio">
+  <meta property="og:description" content="Every descent has a price. A VR horror extraction roguelite for Meta Quest.">
+  <meta property="og:image" content="https://leafandlight.github.io/deep-descent/art/social-cover.webp">
+  <link rel="canonical" href="https://leafandlight.github.io/deep-descent/">
+  <title>Deep Descent | Leaf &amp; Light Studio</title>
+  <link rel="icon" href="art/deep-descent.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=4">
+  <script src="descent.js?v=3" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast">
+    <a class="studio" href="../"><img src="../assets/images/leaf_and_light_logo.png" alt="" width="34" height="34"><span>Leaf &amp; Light<span class="studio-small">Studio</span></span></a>
+    <nav aria-label="Main navigation">
+      <a href="./" aria-current="page">Game</a>
+      <a href="#jogo">Gameplay</a>
+      <a href="#setores">The Depths</a>
+      <a class="privacy-tab" href="privacy/">Privacy Policy</a>
+    </nav>
+  </header>
+
+  <aside class="lift" aria-label="Elevator panel">
+    <span class="lift-label">FLOOR</span>
+    <output id="floor-display" aria-hidden="true">00</output>
+    <div class="lift-track" aria-hidden="true"><span></span></div>
+    <nav aria-label="Elevator stops">
+      <a href="#superficie" aria-label="Surface" aria-current="location">00</a>
+      <a href="#vexa" aria-label="Vexa's cabin">01</a>
+      <a href="#jogo" aria-label="Gameplay">04</a>
+      <a href="#setores" aria-label="The Depths">08</a>
+      <a href="#limiar" aria-label="Hell's threshold">12</a>
+    </nav>
+  </aside>
+
+  <main id="main">
+    <div class="descent-stage" aria-hidden="true">
+      <div class="descent-view"></div>
+      <div class="descent-view"></div>
+      <div class="descent-view"></div>
+      <div class="descent-view"></div>
+      <div class="descent-tint"></div>
+      <div class="descent-rails"></div>
+    </div>
+    <section class="hero stop" id="superficie" data-floor="00">
+      <div class="shaft" aria-hidden="true">
+        <div class="shaft-walls"></div>
+        <div class="shaft-beams"></div>
+      </div>
+      <div class="hero-scene">
+        <img src="art/campaign.webp" width="1672" height="941" alt="Vexa in dark armor beside the mine elevator, with a fiery breach opening behind her" fetchpriority="high">
+      </div>
+      <div class="hero-haze" aria-hidden="true"></div>
+      <canvas class="embers" aria-hidden="true"></canvas>
+      <div class="wrap hero-content">
+        <div class="hero-copy">
+          <p class="label"><span class="pilot"></span> In development for Meta Quest</p>
+          <h1><img src="art/deep-descent.svg" width="606" height="590" alt="Deep Descent"></h1>
+          <p class="hero-line">Every descent has a price.</p>
+          <p class="lede">A VR horror extraction roguelite. Mine the depths, collect souls, and make it back to the elevator alive.</p>
+          <a class="action" href="#vexa">Enter the elevator</a>
+        </div>
+        <a class="hero-credit" href="#vexa"><span>Vexa</span><small>Elevator operator</small></a>
+      </div>
+      <div class="grate" aria-hidden="true"></div>
+    </section>
+
+    <section class="chapter cabin stop" id="vexa" data-floor="01">
+      <div class="wrap chapter-grid">
+        <figure class="frame reveal">
+          <div class="frame-photo"><img src="art/cabin.webp" width="800" height="675" alt="Vexa’s industrial elevator cabin lit by amber lamps" loading="lazy"></div>
+          <figcaption><span class="pilot"></span> Vexa · Concept art</figcaption>
+        </figure>
+        <div class="reveal">
+          <p class="label">Floor 01 / The Cabin</p>
+          <h2>Meet<br><em>Vexa.</em></h2>
+          <p class="lede">You’re going down to meet Nyra. Vexa is the demon who gets you there, one floor at a time.</p>
+          <p class="body-copy">The elevator is your way back between runs. Bring souls to Vexa, prepare for the next sector, and see what waits beyond the doors.</p>
+          <a class="text-link" href="#jogo">Explore the gameplay</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter loop stop" id="jogo" data-floor="04">
+      <div class="wrap">
+        <p class="label">Floor 04 / Gameplay</p>
+        <h2 class="reveal">What will you<br><em>bring back?</em></h2>
+        <div class="steps">
+          <article class="reveal"><h3>Explore</h3><p>Sweep the tunnels with your flashlight, look for ore veins, and listen for movement above the beams.</p></article>
+          <article class="reveal"><h3>Extract</h3><p>Mine ore, scavenge parts, and harvest souls. Decide what’s worth carrying back while you still have time.</p></article>
+          <article class="reveal"><h3>Descend</h3><p>Return to Vexa’s cabin, gear up, and pay your fare. Defeat each sector’s boss to open the way down.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter sectors stop" id="setores" data-floor="08">
+      <div class="wrap">
+        <p class="label">Floor 08 / The Depths</p>
+        <h2 class="reveal">The mine ends.<br><em>The shaft goes on.</em></h2>
+        <p class="lede sector-lede reveal">Follow the rails from the mine into the containment bunker, through the spore caverns and down to the magma depths.</p>
+        <div class="sector-grid">
+          <article class="reveal"><img src="art/sector-mine.webp" width="1120" height="630" alt="" loading="lazy"><div><span>01–03</span><h3>The Mine</h3></div></article>
+          <article class="reveal"><img src="art/sector-bunker.webp" width="1120" height="630" alt="" loading="lazy"><div><span>04–06</span><h3>Containment Bunker</h3></div></article>
+          <article class="reveal"><img src="art/sector-spores.webp" width="1120" height="630" alt="" loading="lazy"><div><span>07–09</span><h3>Spore Caverns</h3></div></article>
+          <article class="reveal"><img src="art/sector-magma.webp" width="1120" height="630" alt="" loading="lazy"><div><span>10–12</span><h3>Magma Depths</h3></div></article>
+        </div>
+        <div class="bestiary" aria-label="Creature concept art">
+          <figure class="reveal"><img src="art/containment.webp" width="950" height="633" loading="lazy" alt="An armored creature with a containment shield and glowing green canister"><figcaption>Containment Soldier</figcaption></figure>
+          <figure class="reveal"><img src="art/ceiling-weaver.webp" width="950" height="535" loading="lazy" alt="A pale, long-limbed creature hanging from the cavern ceiling"><figcaption>Ceiling Weaver</figcaption></figure>
+          <figure class="reveal"><img src="art/forged.webp" width="950" height="535" loading="lazy" alt="A hulking creature made of basalt and glowing magma"><figcaption>The Forged</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter threshold stop" id="limiar" data-floor="12">
+      <div class="wrap threshold-inner reveal">
+        <p class="label"><span class="pilot"></span> Floor 12 / Hell’s Threshold</p>
+        <h2>End of the line<span>.</span></h2>
+        <p class="lede">Deep Descent is in development for Meta Quest.</p>
+        <a class="action" href="#superficie">Return to the surface</a>
+      </div>
+    </section>
+  </main>
+  <footer class="bottom">
+    <div class="wrap"><a href="../">Leaf &amp; Light Studio</a><a href="privacy/">Privacy Policy</a></div>
+  </footer>
+</body>
+</html>
